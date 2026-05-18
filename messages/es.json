@@ -1,0 +1,73 @@
+{
+  "navigation": {
+    "home": "Inicio",
+    "training": "Entrenamiento",
+    "nutrition": "Nutrición",
+    "about": "Nosotros",
+    "careers": "Carreras",
+    "contact": "Contacto"
+  },
+  "auth": {
+    "login": "Iniciar Sesión",
+    "signup": "Registrarse",
+    "logout": "Cerrar Sesión"
+  },
+  "common": {
+    "search": "Buscar",
+    "language": "Idioma",
+    "learnMore": "Saber Más",
+    "getStarted": "Comenzar",
+    "contactUs": "Contáctanos"
+  },
+  "home": {
+    "title": "JAS Nutri-Fit",
+    "tagline": "Viajes reales. Comentarios reales. Resultados reales.",
+    "hero": {
+      "headline": "Somos una Comunidad construida sobre movimiento",
+      "description": "Comunidad bilingüe de fitness en Lynn, MA ofreciendo entrenamiento personalizado, orientación nutricional y apoyo auténtico."
+    }
+  },
+  "training": {
+    "title": "Programas de Entrenamiento",
+    "group": "Entrenamiento Grupal",
+    "personal": "Entrenamiento Personal",
+    "sports": "Entrenamiento Deportivo",
+    "description": "Alcanza tus metas de fitness con nuestros entrenadores expertos y comunidad de apoyo."
+  },
+  "nutrition": {
+    "title": "Orientación Nutricional",
+    "tagline": "Nutrición Diaria. Hecha Fácil.",
+    "mealPlans": "Planes de Comida Personalizados",
+    "inbody": "Evaluación INBody 570",
+    "supplements": "Suplementos",
+    "description": "Planificación nutricional culturalmente competente que honra tu herencia y metas."
+  },
+  "about": {
+    "title": "Nosotros",
+    "headline": "Somos una Comunidad construida sobre movimiento",
+    "trainers": "Conoce a Los Entrenadores",
+    "team": "Conoce al Equipo",
+    "description": "Más que un gimnasio - una comunidad bilingüe donde perteneces."
+  },
+  "contact": {
+    "title": "Contáctanos",
+    "address": "541 Chestnut Street, Lynn, MA 01904",
+    "phone": "Teléfono",
+    "email": "Correo Electrónico",
+    "whatsapp": "WhatsApp",
+    "hours": "Horario",
+    "getInTouch": "Ponte en Contacto"
+  },
+  "footer": {
+    "services": "Servicios",
+    "company": "Empresa",
+    "hours": "Horario",
+    "legal": "Legal",
+    "copyright": "Todos los derechos reservados.",
+    "hoursText": {
+      "weekday": "Lunes - Viernes: 5am - 10pm",
+      "saturday": "Sábado: 7am - 8pm",
+      "sunday": "Domingo: 8am - 6pm"
+    }
+  }
+}

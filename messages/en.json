@@ -1,0 +1,73 @@
+{
+  "navigation": {
+    "home": "Home",
+    "training": "Training",
+    "nutrition": "Nutrition",
+    "about": "About",
+    "careers": "Careers",
+    "contact": "Contact"
+  },
+  "auth": {
+    "login": "Login",
+    "signup": "Sign Up",
+    "logout": "Logout"
+  },
+  "common": {
+    "search": "Search",
+    "language": "Language",
+    "learnMore": "Learn More",
+    "getStarted": "Get Started",
+    "contactUs": "Contact Us"
+  },
+  "home": {
+    "title": "JAS Nutri-Fit",
+    "tagline": "Real journeys. Real feedback. Real results.",
+    "hero": {
+      "headline": "We're a Community built on movement",
+      "description": "Bilingual fitness community in Lynn, MA offering personalized training, nutrition guidance, and authentic support."
+    }
+  },
+  "training": {
+    "title": "Training Programs",
+    "group": "Group Training",
+    "personal": "Personal Training",
+    "sports": "Sports Training",
+    "description": "Achieve your fitness goals with our expert trainers and supportive community."
+  },
+  "nutrition": {
+    "title": "Nutrition Guidance",
+    "tagline": "Everyday Nutrition. Made Easy.",
+    "mealPlans": "Customized Meal Plans",
+    "inbody": "INBody 570 Assessment",
+    "supplements": "Supplements",
+    "description": "Culturally-competent nutrition planning that honors your heritage and goals."
+  },
+  "about": {
+    "title": "About Us",
+    "headline": "We're a Community built on movement",
+    "trainers": "Meet The Trainers",
+    "team": "Meet The Team",
+    "description": "More than a gym - a bilingual community where you belong."
+  },
+  "contact": {
+    "title": "Contact Us",
+    "address": "541 Chestnut Street, Lynn, MA 01904",
+    "phone": "Phone",
+    "email": "Email",
+    "whatsapp": "WhatsApp",
+    "hours": "Hours",
+    "getInTouch": "Get in Touch"
+  },
+  "footer": {
+    "services": "Services",
+    "company": "Company",
+    "hours": "Hours",
+    "legal": "Legal",
+    "copyright": "All rights reserved.",
+    "hoursText": {
+      "weekday": "Monday - Friday: 5am - 10pm",
+      "saturday": "Saturday: 7am - 8pm",
+      "sunday": "Sunday: 8am - 6pm"
+    }
+  }
+}

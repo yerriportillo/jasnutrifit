@@ -4,6 +4,31 @@ UX case study and design documentation for **JAS Nutri-Fit**, a bilingual gym an
 
 The project covers the full UX lifecycle — discovery research with 19 community members, cultural pattern analysis, persona development, information architecture, design system, page-level UI design, and usability testing — culminating in a website and the foundation for a companion mobile app.
 
+## 🚨 Developer Implementation Rules
+
+**⚠️ CRITICAL: Read before coding →** [**DESIGN-RULES.md**](./DESIGN-RULES.md)
+
+### The Two Non-Negotiable Rules:
+1. ❌ **NEVER white text on white background**
+2. ❌ **NEVER black/dark text on colored backgrounds**
+
+### Implementation Documentation:
+- **[DESIGN-RULES.md](./DESIGN-RULES.md)** - Critical contrast rules & common mistakes
+- **[CONTRAST-CHECKER.md](./CONTRAST-CHECKER.md)** - Automated linting script
+- **[THEMING-SYSTEM.md](./THEMING-SYSTEM.md)** - Complete theming guide
+- **[THEMING-SYSTEM-README.md](./THEMING-SYSTEM-README.md)** - Quick start
+- **[THEMING-EXAMPLES.tsx](./THEMING-EXAMPLES.tsx)** - Copy-paste examples
+- **[CONTENT-AUDIT.md](./CONTENT-AUDIT.md)** - Implementation status
+- **[MIGRATION-GUIDE.md](./MIGRATION-GUIDE.md)** - Font & system migrations
+
+### Automated Tools:
+```bash
+npm run check:contrast  # Check for contrast rule violations
+npm run fix:contrast    # Auto-fix violations where possible
+```
+
+---
+
 ## Documentation Index
 
 | # | File | Aspect |
