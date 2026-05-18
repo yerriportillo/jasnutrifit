@@ -14,7 +14,7 @@ export default function StructuredData({ type = 'local-business' }: StructuredDa
     '@type': 'Organization',
     name: 'JAS Nutri-Fit',
     url: baseUrl,
-    logo: `${baseUrl}/og-image.svg`,
+    logo: `${baseUrl}/og-image.jpg`,
     description: 'Bilingual fitness community offering training, nutrition guidance, and personalized coaching in Lynn, Massachusetts.',
     foundingDate: '2010',
     sameAs: [
@@ -29,7 +29,7 @@ export default function StructuredData({ type = 'local-business' }: StructuredDa
     '@type': 'HealthAndBeautyBusiness',
     '@id': baseUrl,
     name: 'JAS Nutri-Fit',
-    image: `${baseUrl}/og-image.svg`,
+    image: `${baseUrl}/og-image.jpg`,
     url: baseUrl,
     telephone: '+1-234-567-890', // Update with actual phone number
     priceRange: '$$',

@@ -54,7 +54,7 @@ export const metadata: Metadata = {
     siteName: "JAS Nutri-Fit",
     images: [
       {
-        url: "/og-image.svg",
+        url: "/og-image.jpg",
         width: 1200,
         height: 630,
         alt: "JAS Nutri-Fit - Fitness & Nutrition for Our Community",
@@ -65,7 +65,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "JAS Nutri-Fit | Community Gym in Lynn, MA",
     description: "Real journeys. Real feedback. Real results. Bilingual fitness community offering training, nutrition guidance, and personalized coaching.",
-    images: ["/og-image.svg"],
+    images: ["/og-image.jpg"],
   },
   robots: {
     index: true,
