@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://jas-nutrifit.vercel.app
+
+# Sitemaps
+Sitemap: https://jas-nutrifit.vercel.app/sitemap.xml

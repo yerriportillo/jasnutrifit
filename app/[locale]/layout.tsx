@@ -18,8 +18,70 @@ const strichpunkt = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "JAS Nutri-Fit | Community Gym in Lynn, MA",
-  description: "Real journeys. Real feedback. Real results. Bilingual fitness community offering training, nutrition guidance, and personalized coaching.",
+  metadataBase: new URL("https://jas-nutrifit.vercel.app"),
+  title: {
+    default: "JAS Nutri-Fit | Community Gym in Lynn, MA",
+    template: "%s | JAS Nutri-Fit",
+  },
+  description: "Real journeys. Real feedback. Real results. Bilingual fitness community offering training, nutrition guidance, and personalized coaching in Lynn, Massachusetts.",
+  keywords: [
+    "gym Lynn MA",
+    "bilingual fitness",
+    "Spanish-speaking gym",
+    "personal training Lynn",
+    "nutrition coaching",
+    "community fitness",
+    "JAS Nutri-Fit",
+    "Lynn Massachusetts gym",
+    "culturally inclusive fitness",
+    "affordable gym membership",
+  ],
+  authors: [{ name: "JAS Nutri-Fit" }],
+  creator: "JAS Nutri-Fit",
+  publisher: "JAS Nutri-Fit",
+  formatDetection: {
+    email: false,
+    address: false,
+    telephone: false,
+  },
+  openGraph: {
+    type: "website",
+    locale: "en_US",
+    alternateLocale: ["es_ES"],
+    url: "https://jas-nutrifit.vercel.app",
+    title: "JAS Nutri-Fit | Community Gym in Lynn, MA",
+    description: "Real journeys. Real feedback. Real results. Bilingual fitness community offering training, nutrition guidance, and personalized coaching.",
+    siteName: "JAS Nutri-Fit",
+    images: [
+      {
+        url: "/og-image.svg",
+        width: 1200,
+        height: 630,
+        alt: "JAS Nutri-Fit - Fitness & Nutrition for Our Community",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "JAS Nutri-Fit | Community Gym in Lynn, MA",
+    description: "Real journeys. Real feedback. Real results. Bilingual fitness community offering training, nutrition guidance, and personalized coaching.",
+    images: ["/og-image.svg"],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
+  verification: {
+    // Add Google Search Console verification token here when available
+    // google: "your-verification-token",
+  },
 };
 
 export function generateStaticParams() {

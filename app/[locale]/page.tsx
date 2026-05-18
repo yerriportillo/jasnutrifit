@@ -5,6 +5,7 @@ import Footer from '@/components/sections/Footer';
 import { Button, ScrollReveal, Section } from '@/components/primitives';
 import ProgramGrid from '@/components/marketing/ProgramGrid';
 import ReviewCarousel from '@/components/marketing/ReviewCarousel';
+import StructuredData from '@/components/seo/StructuredData';
 import { programs, reviews } from '@/data';
 
 export default function Home() {
@@ -12,6 +13,7 @@ export default function Home() {
 
   return (
     <div className="min-h-screen bg-[var(--color-bg-primary)] flex flex-col">
+      <StructuredData type="local-business" />
       <Header />
 
       {/* Spacer for floating header */}
